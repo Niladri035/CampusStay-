@@ -68,7 +68,7 @@ const SearchBar = () => {
         </div>
 
         <button className="search-btn">
-          <i className="ri-search-line"></i> Book Now
+          <i className="ri-search-line"></i> Search
         </button>
 
       </div>

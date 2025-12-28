@@ -15,11 +15,11 @@ const MainBody = () => {
           </h1>
           <p>Comfortable • Affordable • Secure</p>
           <button>
-            Search <i className="ri-arrow-right-long-line"></i>
+            Find Your Stay <i className="ri-arrow-right-long-line"></i>
           </button>
         </div>
 
-        
+
         <SearchBar />
       </section>
 
