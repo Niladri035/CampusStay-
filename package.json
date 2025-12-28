@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
@@ -28,10 +30,5 @@
     "globals": "^16.5.0",
     "vite": "^7.2.4"
   },
-  "homepage": "https://github.com/Niladri035/CampusStay-",
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
-
+  "homepage": "https://github.com/Niladri035/CampusStay-"
 }
