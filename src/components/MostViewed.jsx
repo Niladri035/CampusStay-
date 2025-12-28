@@ -100,7 +100,7 @@ const MostViewed = () => {
         slidesPerView={3.7}
         spaceBetween={10}
         loop={true}
-        loopAdditionalSlides={3}
+        loopAdditionalSlides={3.7}
         speed={1800}
         autoplay={{
           delay: 0,                 // continuous movement
@@ -109,9 +109,9 @@ const MostViewed = () => {
         }}
         allowTouchMove={false}     // remove if you want dragging
         breakpoints={{
-          0: { slidesPerView: 1 },
-          768: { slidesPerView: 2 },
-          1024: { slidesPerView: 3 },
+          0: { slidesPerView: 1.5 },
+          768: { slidesPerView: 2.5 },
+          1024: { slidesPerView: 3.7 },
 
         }}
       >
